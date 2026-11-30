@@ -32,3 +32,7 @@ an image the repository holds").
 
 MIT — see `LICENSE`. News facts belong to their reporting outlets, listed in
 `SOURCES.md`; headlines here are original summaries written for this entry.
+
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/gdgeges/news-image-20261129-entry/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/gdgeges/news-image-20261129-entry/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
